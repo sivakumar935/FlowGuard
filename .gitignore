@@ -1,0 +1,37 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Raw and processed datasets
+data/Raw/*
+data/processed/*
+
+# Keep data folders in GitHub
+!data/Raw/.gitkeep
+!data/processed/.gitkeep
+
+# Trained model files
+models/**/*.pkl
+models/**/*.joblib
+models/**/*.h5
+models/**/*.pt
+models/**/*.pth
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

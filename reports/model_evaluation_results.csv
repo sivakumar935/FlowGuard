@@ -1,0 +1,6 @@
+Technique,Method,ARI,NMI,Accuracy,Malicious Precision,Malicious Recall,Malicious F1 Score
+KMeans Clustering,Clustering,-0.0385,0.0099,,,,
+PCA + KMeans,Dimensionality Reduction + Clustering,-0.0402,0.0107,,,,
+Isolation Forest,Anomaly Detection,,,0.62,0.22,0.23,0.23
+Local Outlier Factor,Anomaly Detection,,,0.65,0.28,0.29,0.28
+KNN Similarity Search,Similarity Search,,,,,,
